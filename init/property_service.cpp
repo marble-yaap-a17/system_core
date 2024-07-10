@@ -1418,9 +1418,32 @@ static void SetSafetyNetProps() {
         // Array of property-value pairs to set
         std::vector<std::pair<std::string, std::string>> properties = {
             {"ro.boot.flash.locked", "1"},
+            {"ro.boot.vbmeta.device_state", "locked"},
             {"ro.boot.verifiedbootstate", "green"},
             {"ro.boot.veritymode", "enforcing"},
-            {"ro.boot.vbmeta.device_state", "locked"}
+            {"ro.boot.warranty_bit", "0"},
+            {"ro.warranty_bit", "0"},
+            {"ro.debuggable", "0"},
+            {"ro.force.debuggable", "0"},
+            {"ro.adb.secure", "1"},
+            {"ro.secure", "1"},
+            {"ro.bootimage.build.type", "user"},
+            {"ro.build.type", "user"},
+            {"ro.build.keys", "release-keys"},
+            {"ro.build.tags", "release-keys"},
+            {"ro.system.build.tags", "release-keys"},
+            {"ro.product.build.type", "user"},
+            {"ro.odm.build.type", "user"},
+            {"ro.system.build.type", "user"},
+            {"ro.system_ext.build.type", "user"},
+            {"ro.vendor.build.type", "user"},
+            {"ro.vendor_dlkm.build.type", "user"},
+            {"ro.vendor.boot.warranty_bit", "0"},
+            {"ro.vendor.warranty_bit", "0"},
+            {"vendor.boot.vbmeta.device_state", "locked"},
+            {"vendor.boot.verifiedbootstate", "green"},
+            {"oplusboot.verifiedbootstate", "green"},
+            {"sys.oem_unlock_allowed", "0"},
         };
 
         // Iterate through the vector and set properties
